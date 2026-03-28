@@ -1,0 +1,22 @@
+{
+  "name": "zkkyc",
+  "version": "1.0.0",
+  "description": "Decentralized Digital Identity & Privacy-Preserving KYC Verification System",
+  "scripts": {
+    "compile": "npx hardhat compile",
+    "test": "npx hardhat test",
+    "coverage": "npx hardhat coverage",
+    "deploy:local": "npx hardhat run scripts/deploy.js --network localhost",
+    "deploy:sepolia": "npx hardhat run scripts/deploy.js --network sepolia",
+    "node": "npx hardhat node",
+    "register": "npx hardhat run scripts/registerIdentity.js --network localhost"
+  },
+  "dependencies": {
+    "@openzeppelin/contracts": "^5.1.0"
+  },
+  "devDependencies": {
+    "@nomicfoundation/hardhat-toolbox": "^4.0.0",
+    "dotenv": "^17.3.1",
+    "hardhat": "^2.22.0"
+  }
+}

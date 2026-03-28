@@ -1,0 +1,52 @@
+
+
+  ClaimVerifier
+    submitClaim
+      ✔ should submit a valid AGE_ABOVE_18 claim
+      ✔ should reject claim from unverified user
+      ✔ should reject claim with untrusted issuer signature
+      ✔ should reject expired expiry timestamp
+      ✔ should update reputation score on claim submission
+    verifyClaim
+      ✔ should return true for valid, non-expired claim
+      ✔ should return false for expired claim
+      ✔ should reject unauthorized dApp (no access granted)
+      ✔ should return false for non-existent claim
+    batchVerifyClaims
+      ✔ should verify multiple claims in one transaction
+    Access Grant/Revoke Flow
+      ✔ should allow verification after access grant
+      ✔ should deny verification after access revoke
+    Revoked Identity
+      ✔ should not allow claim submission after identity revocation
+    Claim Delegation
+      ✔ should allow delegate to renew claim
+      ✔ should reject renewal from non-delegate
+      ✔ should revoke delegation
+    revokeClaim
+      ✔ should allow user to revoke their own claim
+
+  IdentityRegistry
+    registerIdentity
+      ✔ should register identity with a valid issuer signature
+      ✔ should mint a Soulbound Token on registration
+      ✔ should reject registration with invalid issuer signature
+      ✔ should reject duplicate registration
+      ✔ should reject duplicate identity hash
+      ✔ should reject zero hash
+    revokeIdentity
+      ✔ should revoke identity and burn SBT
+      ✔ should fail if identity not registered
+    Soulbound Token (SBT)
+      ✔ should not allow transferring SBT
+      ✔ should have correct token name and symbol
+    Social Recovery
+      ✔ should set guardians successfully
+      ✔ should reject fewer than 3 guardians
+      ✔ should complete recovery with 3-of-5 guardian approvals
+      ✔ should reject recovery from non-guardian
+      ✔ should reject double voting
+
+
+  32 passing (1s)
+
